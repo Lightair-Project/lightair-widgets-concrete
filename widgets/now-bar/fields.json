@@ -1,0 +1,81 @@
+{
+ "tag": {
+  "type": "text",
+  "label": "Tag",
+  "value": "Now",
+  "group": "Headline"
+ },
+ "headline": {
+  "type": "text",
+  "label": "Headline",
+  "value": "Boss rush, attempt 12",
+  "group": "Headline"
+ },
+ "presets": {
+  "type": "textfield",
+  "label": "Preset headlines (one per line)",
+  "value": "Boss rush, attempt 12\nChat picks the loadout\nJust chatting, ask anything",
+  "group": "Headline"
+ },
+ "next": {
+  "type": "button",
+  "label": "Next preset",
+  "group": "Headline"
+ },
+ "clearPreset": {
+  "type": "button",
+  "label": "Use typed headline",
+  "group": "Headline"
+ },
+ "loud": {
+  "type": "colorpicker",
+  "label": "Loud colour",
+  "value": "#FF4D00",
+  "group": "Look"
+ },
+ "grid": {
+  "type": "checkbox",
+  "label": "Grid lines",
+  "value": true,
+  "group": "Look"
+ },
+ "shadow": {
+  "type": "slider",
+  "label": "Shadow offset",
+  "value": 8,
+  "min": 0,
+  "max": 16,
+  "step": 1,
+  "group": "Look"
+ },
+ "allCaps": {
+  "type": "checkbox",
+  "label": "All caps",
+  "value": true,
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 100,
+  "min": 30,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 140,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}
